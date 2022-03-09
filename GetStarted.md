@@ -1,8 +1,10 @@
 After you've added the [library as a dependency](https://github.com/Matyrobbrt/CurseForgeJavaAPI#adding-the-dependency) let's see how you can start using this library.
 ## Creating the `CurseForgeAPI` instance
-All of the requests to the CFCore API need to be authorised with an [API Key](https://support.curseforge.com/en/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key), and are made through a `CurseForgeAPI` instance. The class has 2 constructors. It is **recommended** that the first constructor (the one with only an API Key) is used, because all of the other objects needed (mainly the GSON) are configured as needed already.
+All of the requests to the CFCore API need to be authorised with an [API Key](https://support.curseforge.com/en/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key), and are made through a `CurseForgeAPI` instance, which can be created using the `Builder`. 
 ```java
-final CurseForgeAPI cfApi = new CurseForgeAPI(API_KEY); // this is our API Key
+final CurseForgeAPI cfApi = CurseForgeJavaAPI.builder()
+    .apiKey(API_KEY) // this is our API Key 
+    .build();
 ```
 ## Making Requests
 ### Blocking Requests
