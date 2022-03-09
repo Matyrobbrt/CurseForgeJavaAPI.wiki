@@ -4,6 +4,7 @@ All of the requests to the CFCore API need to be authorised with an [API Key](ht
 ```java
 final CurseForgeAPI cfApi = CurseForgeJavaAPI.builder()
     .apiKey(API_KEY) // this is our API Key 
+    .uploadApiToken(UPLOAD_API_TOKEN) // a token for the Upload API, can be null
     .build();
 ```
 ## Making Requests
