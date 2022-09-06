@@ -2,7 +2,7 @@ After you've added the [library as a dependency](https://github.com/Matyrobbrt/C
 ## Creating the `CurseForgeAPI` instance
 All of the requests to the CFCore API need to be authorised with an [API Key](https://support.curseforge.com/en/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key), and are made through a `CurseForgeAPI` instance, which can be created using the `Builder`. 
 ```java
-final CurseForgeAPI cfApi = CurseForgeJavaAPI.builder()
+final CurseForgeAPI cfApi = CurseForgeAPI.builder()
     .apiKey(API_KEY) // this is our API Key 
     .uploadApiToken(UPLOAD_API_TOKEN) // a token for the Upload API, can be null
     .build();
